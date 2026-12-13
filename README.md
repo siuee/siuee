@@ -1,6 +1,6 @@
 ## Hi, I'm Sudip 👋
 
-Cybersecurity graduate (Texas A&M University–Commerce, 2026) focused on SOC operations, detection engineering and cloud security. Based in Irving, Texas.
+Cybersecurity graduate focused on SOC operations, detection engineering and cloud security. Based in Irving, Texas.
 
 I'm looking for **SOC Analyst, Security Analyst, Detection Engineer and Cloud Security** roles (on-site, hybrid or remote). I work mostly in Python, and I build detection labs with Wazuh, Splunk, ELK and YARA.
 
