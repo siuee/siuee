@@ -1,8 +1,6 @@
-## Hi, I'm Sudip 👋
+## Hi 👋
 
-Cybersecurity graduate focused on SOC operations, detection engineering and cloud security. Based in Irving, Texas.
-
-I'm looking for **SOC Analyst, Security Analyst, Detection Engineer and Cloud Security** roles (on-site, hybrid or remote). I work mostly in Python, and I build detection labs with Wazuh, Splunk, ELK and YARA.
+focused on SOC operations, detection engineering and cloud security. 
 
 ### Selected projects
 
@@ -13,6 +11,3 @@ I'm looking for **SOC Analyst, Security Analyst, Detection Engineer and Cloud Se
 - [**SurfaceWatch**](https://github.com/siuee/SurfaceWatch) *(in progress)*: an attack-surface scanner for domains you own, with deny-by-default authorization and explainable findings.
 - [**PURPLELAB**](https://github.com/siuee/purplelab) *(in progress)*: a purple-team learning lab that turns synthetic telemetry into tested detection rules and Sigma exports.
 
-### Contact
-
-LinkedIn: [linkedin.com/in/sudip-k-941454123](https://www.linkedin.com/in/sudip-k-941454123)
