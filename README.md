@@ -2,6 +2,8 @@
 
 focused on SOC operations, detection engineering and cloud security. 
 
+**Portfolio:** [Sudip Koirala, cybersecurity and full-stack work](https://portfolio-tan-three-15.vercel.app/) · [Security homelab](https://portfolio-tan-three-15.vercel.app/homelab)
+
 ### Selected projects
 
 - [**minimal-C2**](https://github.com/siuee/minimal-C2): a minimal command-and-control framework for learning, built for use in an isolated lab only.
